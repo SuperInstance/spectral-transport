@@ -1,0 +1,10 @@
+[package]
+name = "spectral-transport"
+version = "0.1.0"
+edition = "2021"
+description = "Spectral methods for analyzing transport properties on graphs"
+license = "MIT"
+
+[lib]
+name = "spectral_transport"
+path = "src/lib.rs"
